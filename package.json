@@ -1,0 +1,30 @@
+{
+    "name": "page-rank",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.ts",
+    "scripts": {
+        "format": "prettier --config prettier.config.mjs --write . && prettier --config .prettierrc.mjs --write .",
+        "fg": "npm run format && git add . && git commit -m \"✨feature: format\"",
+        "lint": "eslint ."
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "dependencies": {
+        "decimal.js": "^10.6.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.36.0",
+        "@ianvs/prettier-plugin-sort-imports": "^4.7.0",
+        "@types/node": "^22.14.1",
+        "eslint": "^9.36.0",
+        "glob": "^11.0.3",
+        "globals": "^16.4.0",
+        "prettier": "^3.6.2",
+        "prettier-plugin-organize-imports": "^4.3.0",
+        "typescript": "^5.8.3",
+        "typescript-eslint": "^8.44.1"
+    }
+}
